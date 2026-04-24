@@ -1,54 +1,27 @@
-# React + TypeScript Registration Form
+# Проект: Страница регистрации с валидацией
 
-## 📌 About the project
+## Запуск проекта
 
-This project is a registration form built with React and TypeScript.
+1. Установите зависимости:
+npm install
 
-It includes:
-- Form validation
-- API mock request
-- React Router navigation
-- Automated tests
-
----
-
-## 🚀 Features
-
-- Login / Email / Password form
-- Validation with simple-react-validator
-- Disabled submit button until form is valid
-- Success message on submit
-- Header navigation link
-
----
-
-## 🧰 Tech Stack
-
-- React
-- TypeScript
-- React Router DOM
-- simple-react-validator
-- Jest
-- React Testing Library
-
----
-
-## ▶️ How to run
-
-npm install  
+2. Запустите приложение:
 npm start
 
----
+3. Откройте в браузере:
+http://localhost:3000
 
-## 🧪 How to run tests
+## Запуск тестов
 
+1. Выполните команду:
 npm test
 
----
+2. Убедитесь, что все тесты проходят успешно.
 
-## 📁 Structure
+## Структура проекта
 
-src/
-components/
-api/
-App.tsx# my-app
+- `src/components/RegistrationForm.tsx` — форма регистрации.
+- `src/api/auth.ts` — API-заглушка.
+- `src/components/index.ts` — реэкспорт компонентов.
+- `src/components/RegistrationForm.test.tsx` — тесты.
+- `src/components/Header.tsx` — Header с навигацией.
